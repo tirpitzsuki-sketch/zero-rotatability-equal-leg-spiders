@@ -1,0 +1,6 @@
+name = "spider_formalization"
+version = "0.1.0"
+defaultTargets = ["Spider"]
+
+[[lean_lib]]
+name = "Spider"
